@@ -1,6 +1,6 @@
 import './SiteHeader.css'
 
-const REPOSITORY_URL = 'https://github.com/BlazewskiAdam/webdevkredek'
+const REPOSITORY_URL = 'https://github.com/BlazewskiAdam/Nvidia-Hub'
 
 export function SiteHeader() {
   return (
