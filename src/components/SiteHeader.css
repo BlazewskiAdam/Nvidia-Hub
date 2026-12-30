@@ -1,0 +1,25 @@
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-block: 1rem;
+}
+
+.site-header__brand,
+.site-header__link {
+  padding-block: 0.625rem;
+  color: var(--color-text);
+}
+
+.site-header__brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-header__brand:hover,
+.site-header__link:hover {
+  color: var(--color-accent);
+}
